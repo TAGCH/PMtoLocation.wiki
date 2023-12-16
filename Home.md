@@ -6,5 +6,5 @@ The Smart PM2.5 Monitoring System which combines real-time data from PM2.5 senso
 * [[API provide to users]]
 * [[Sensor]]
 * [[Database Schema]]
-* [[Overall architecture]]
+* [[Overall Architecture]]
 * [Presentation Slide](https://www.canva.com/design/DAF1dQLmS1E/p0dwFgQiAXkuH67rWw9H7Q/edit?utm_content=DAF1dQLmS1E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
